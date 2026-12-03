@@ -8,7 +8,7 @@ One complete omelette recipe in a single pan: three eggs, cold butter that foams
 
 ## The entry
 
-`main.ts` writes the recipe as plain text to `/output/entry.txt` (993 characters, inside the 1–1000 gate). It gives exact amounts for the eggs, the fillings and the extras, step-by-step cooking with times and heat, two variations (mushroom & thyme; smoked salmon & dill) and three tips for a fluffy, golden omelette.
+`main.ts` writes the recipe as plain text to `/output/entry.txt` (995 characters, inside the 1–1000 gate). It gives exact amounts for the eggs, the fillings and the extras, step-by-step cooking with times and heat, two variations (mushroom & thyme; smoked salmon & dill) and three tips for a fluffy, golden omelette.
 
 ## Run it
 
